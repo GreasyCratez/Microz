@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "microz",
+  "kind": "effect",
+  "style": "multi-fx",
+  "family": "Multi",
+  "tags": [
+    "guitar",
+    "bass",
+    "filter",
+    "analog-modeling",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Filter"
+}

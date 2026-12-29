@@ -1,0 +1,29 @@
+{
+  "name": "Microz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Mcrz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MICROZ",
+  "knobs": [
+    { "parameter": 8, "label": "Start" },
+    { "parameter": 9, "label": "Stop" },
+    { "parameter": 10, "label": "Rate" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 2, "label": "Sub" },
+    { "parameter": 5, "label": "Square" },
+    { "parameter": 7, "label": "Reso" }
+  ],
+  "file32": "VST/microz-arm32.so",
+  "file64": "VST/microz-arm64.so",
+  "description": "Guitar and bass synth pedal with a swept filter",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
